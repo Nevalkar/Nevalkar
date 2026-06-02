@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Raul 👋
 
-<!--
-**Nevalkar/Nevalkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Clinical Genetic Scientist | Full-Stack Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧬 Working in genomics and precision medicine
+
+💻 Building apps with:
+- SwiftUI
+- React
+- Python
+- AI & LLMs
+
+🎬 Interested in filmmaking, storytelling and digital creativity.
+
+## Tech Stack
+
+![Swift](...)
+![Python](...)
+![React](...)
+
+## GitHub Stats
+
+![Stats](...)
+
+## Current Projects
+
+- AI-powered mobile apps
+- Open-source AI infrastructure
+- Travel platform
